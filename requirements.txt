@@ -1,0 +1,7 @@
+streamlit
+datasets
+pandas
+sentence-transformers
+faiss-cpu
+transformers
+torch
